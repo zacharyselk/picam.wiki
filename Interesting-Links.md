@@ -1,0 +1,1 @@
+Hardware Pulse Synchronization: https://www.raspberrypi.org/forums/viewtopic.php?t=190314
