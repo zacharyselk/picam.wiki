@@ -1,3 +1,10 @@
+# picamera
 PiCamera Documentation: http://picamera.readthedocs.io/en/release-1.12/<br>
 __Well__ Commented PiCamera Code: https://picamera.readthedocs.io/en/release-1.13/_modules/<br>
 Hardware Pulse Synchronization: https://www.raspberrypi.org/forums/viewtopic.php?t=190314<br>
+
+# Pixy camera
+pixy wiki http://www.cmucam.org/projects/cmucam5/wiki
+pixy real-time mouse behavior paper http://www.eneuro.org/content/early/2017/02/14/ENEURO.0245-16.2017
+
+
