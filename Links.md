@@ -4,7 +4,7 @@ __Well__ Commented PiCamera Code: https://picamera.readthedocs.io/en/release-1.1
 Hardware Pulse Synchronization: https://www.raspberrypi.org/forums/viewtopic.php?t=190314<br>
 Info on c/++ picamera recording 
 * https://www.raspberrypi.org/forums/viewtopic.php?t=120555
-* https://github.com/BrokenEmpire/PiCamera
+* https://web.archive.org/web/20160803202903/https://www.broadcom.com/docs/support/videocore/VideoCoreIV-AG100-R.pdf
 
 # Pixy camera
 pixy wiki http://www.cmucam.org/projects/cmucam5/wiki
