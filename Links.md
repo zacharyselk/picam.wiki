@@ -10,4 +10,7 @@ Info on c/++ picamera recording
 pixy wiki http://www.cmucam.org/projects/cmucam5/wiki
 pixy real-time mouse behavior paper http://www.eneuro.org/content/early/2017/02/14/ENEURO.0245-16.2017
 
+# OpenMax
+Example code https://github.com/SonienTaegi/rpi-omx-tutorial
+
 
